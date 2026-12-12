@@ -1,0 +1,28 @@
+# 03 — CI skill-lint workflow (spec — place at .github/workflows/skill-lint.yml in the target repo)
+# EXSALA HERMES MOD · powered by Gienetic
+# Run the dependency-free validator on every push/PR. STRICT=1 so name≠dir and
+# second-person descriptions are caught, not just hard errors.
+
+name: skill-lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate SKILL.md frontmatter
+        run: node tools/validate-skills.mjs .
+        env:
+          STRICT: "1"
+
+# Optional second job once feature #2 lands:
+#  benchmark: assert BENCHMARK.md exists and README's savings claims reference it
+#    run: test -f BENCHMARK.md
