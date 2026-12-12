@@ -1,6 +1,6 @@
 ---
-name: ultimate-protocol-simulator
-description: Use this skill ALWAYS when the user explicitly requests "ultimate mode", "max efficiency", "binary mode", or asks you to write code with literally zero English output. This forces the agent into a non-human syntax protocol.
+name: ultimate-protocol
+description: This skill should be used when the user explicitly requests "ultimate mode", "max efficiency", "binary mode", or asks the agent to execute with zero conversational English output; it switches the agent to machine-only mode reporting via a single minified JSON status block.
 ---
 
 # Ultimate Protocol Simulator

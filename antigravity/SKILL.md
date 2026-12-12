@@ -1,4 +1,7 @@
-name: antigravity-protocol description: Use this skill ALWAYS whenever the user asks you to write code, modify files, fix bugs, plan features, or do any software development task. Trigger this whenever the user wants efficient execution, low token usage, or mentions "antigravity", "planning mode", "fast path", or complains about you using too many tokens or thinking too much.
+---
+name: antigravity
+description: This skill should be used when the user asks to write code, modify files, fix bugs, plan a feature, or do any software development task; also when the user wants efficient low-token execution or mentions "antigravity", "planning mode", "fast path", or complains about excessive token use or verbose output.
+---
 Antigravity Protocol: High-Efficiency Coding
 This skill instructs Claude to drop high-token conversational behavior and adopt a strict, API-driven, structured approach to software development, prioritizing exact edits and planning over exploratory guessing.
 
