@@ -54,7 +54,9 @@ The screenshot after i run some tests :
    * **Mac/Linux:** `~/.claude/skills/antigravity`
 2. Download the `SKILL.md` file from the relevant folder in this repository.
 3. Place it in the folder created above.
-4. Open Claude Code and say: *"Activate Antigravity Protocol"* or *"Use Ultimate Mode."*
+4. Open Claude Code and say: *"Activate Antigravity Protocol"* or *"Use Ultimate Mode."*   Skill names now equal their folder names: `antigravity`, `antigravity-v2`, `ultimate-protocol`.
+
+> **Coexistence:** Install exactly one Antigravity version (`antigravity` or `antigravity-v2`); they share trigger scope and must not be installed side by side.
 
 ## 📄 License
 This project is open-source and available under the **MIT License**.
